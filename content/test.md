@@ -2,4 +2,4 @@
 title: Title
 ---
 
-Sample text
+Sample text!
