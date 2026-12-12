@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: quartz-test.github.io/quartz-test/
+  baseUrl: "quartz-test.github.io/quartz-test/"
   ignorePatterns:
     - private
     - templates
